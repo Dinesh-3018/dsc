@@ -2,6 +2,8 @@
 
 A card payment page built with React and TypeScript. It covers the full payment lifecycle, including the awkward parts: declined cards, slow banks, lost connections and retries. There is no payment SDK. The gateway is simulated in the frontend.
 
+Live app: https://dsc-navy-six.vercel.app
+
 ## Setup
 
 You need Node.js 22.13 or newer.
